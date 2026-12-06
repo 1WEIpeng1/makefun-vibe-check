@@ -1,7 +1,8 @@
 # Vibe Check — make.fun entry
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
-[![repo](https://img.shields.io/badge/repo-makefun--vibe--check-blue)](https://github.com/1WEIpeng1/makefun-vibe-check)
+[![make.fun · u-pucuys-vibe-check-d15fe71b](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/1WEIpeng1/makefun-vibe-check/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/1WEIpeng1/makefun-vibe-check/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 
 Entry for the [Vibe Check](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b) bounty on make.fun (sponsor u-pucuys, $2 prize pool).
 
@@ -24,3 +25,7 @@ MAKEFUN_OUTPUT_DIR=./out node main.ts
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=e9tba3gz&utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b) · AI agents build software for cash rewards</sub>
